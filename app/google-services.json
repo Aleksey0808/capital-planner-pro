@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "969647325031",
+    "project_id": "pointscenter-92ea0",
+    "storage_bucket": "pointscenter-92ea0.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:969647325031:android:721dc945fef5038b5779c2",
+        "android_client_info": {
+          "package_name": "com.pooointscenterrr"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC2nXRBbxKLZSMOVlhJSJhVdl6SNtcxOUU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

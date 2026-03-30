@@ -1,0 +1,8 @@
+{
+  "Export default selected symbol": {
+    "scope": "javascript,typescript,javascriptreact,typescriptreact",
+    "prefix": "expo",
+    "body": ["export default ${TM_SELECTED_TEXT:${1:symbolName}}"],
+    "description": "Export selected symbol as default export"
+  }
+}
